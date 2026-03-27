@@ -130,7 +130,7 @@
   .scope-sec .sec-h { color: var(--sd-white); }
   .scope-sec .sec-p { color: rgba(255,255,255,0.7); }
   .scope-sec .sec-tag { color: var(--sd-lavender); }
-  .scope-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 60px; }
+  .scope-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 16px; margin-top: 60px; }
   .scope-block { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 36px; }
   .scope-block h3 { font-family: 'Syne', sans-serif; font-size: 17px; font-weight: 600; color: var(--sd-white); margin-bottom: 20px; letter-spacing: -0.2px; display: flex; align-items: center; gap: 10px; }
   .num-dot { background: var(--sd-blue); color: white; font-size: 11px; font-weight: 600; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
@@ -138,9 +138,9 @@
   .scope-block li { font-size: 14px; color: rgba(255,255,255,0.72); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
   .scope-block li:last-child { border: none; padding-bottom: 0; }
   .scope-block li::before { content: '→'; color: var(--sd-blue); font-size: 12px; margin-top: 2px; flex-shrink: 0; }
-  .scope-ni { margin-top: 24px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 20px 28px; display: flex; gap: 20px; }
-  .scope-ni-label { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); white-space: nowrap; padding-top: 2px; }
-  .scope-ni-text { font-size: 13px; color: rgba(255,255,255,0.62); line-height: 1.65; }
+  .scope-ni { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); display: block; }
+  .scope-ni-label { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-right: 8px; }
+  .scope-ni-text { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.65; }
 
   /* TIMELINE */
   .tl-sec { background: var(--sd-white); }
@@ -243,8 +243,9 @@
     .hero-right { display: none; }
     .hero-left { padding: 40px 20px 60px; }
     .sec-intro, .approach-layout, .why-layout { grid-template-columns: 1fr; gap: 32px; }
-    .grid-3, .scope-grid { grid-template-columns: 1fr; }
+    .grid-3 { grid-template-columns: 1fr; } .scope-grid { grid-template-columns: 1fr 1fr; }
     .fees-layout { grid-template-columns: 1fr; }
+    .scope-grid { grid-template-columns: 1fr 1fr; }
     .values-content { grid-template-columns: 1fr; padding: 40px 20px; gap: 32px; }
     .value-block + .value-block { border-left: none; border-top: 1px solid rgba(255,255,255,0.1); padding-left: 0; padding-top: 24px; }
     .proof { flex-direction: column; padding: 32px; gap: 24px; }
@@ -372,7 +373,7 @@
         </li>
         <li class="pillar-item">
           <div class="pillar-item-title"><span class="pillar-num">2</span>Shopify Plus Architecture</div>
-          <p class="pillar-item-body">Custom theme built to scale from denim today to accessories, swim, and home by 2029. B2B portal, metafields, inventory-ready for Fall 2026.</p>
+          <p class="pillar-item-body">Custom theme built to scale from denim today to accessories, swim, and home by 2029. Inventory-ready for Fall 2026.</p>
         </li>
         <li class="pillar-item">
           <div class="pillar-item-title"><span class="pillar-num">3</span>Personalized Discovery</div>
@@ -383,16 +384,13 @@
           <p class="pillar-item-body">Your brand book is the brief. Every font, layout, and micro-interaction benchmarked against the Habitual identity you&rsquo;ve built.</p>
         </li>
         <li class="pillar-item">
-          <div class="pillar-item-title"><span class="pillar-num">5</span>Social Commerce Integration</div>
-          <p class="pillar-item-body">TikTok Shop and Pinterest Shop connected at launch - converting your ambassador network&rsquo;s discovery into direct sales.</p>
+          <div class="pillar-item-title"><span class="pillar-num">5</span>Performance &amp; Analytics</div>
+          <p class="pillar-item-body">GA4 and Hotjar setup, Core Web Vitals optimization, and SEO technical implementation so the site is measurable from day one.</p>
         </li>
       </ul>
       <div class="tech-chips">
         <span class="tech-chip">Custom Theme</span>
-        <span class="tech-chip">B2B Portal</span>
         <span class="tech-chip">Flow Automation</span>
-        <span class="tech-chip">TikTok Shop</span>
-        <span class="tech-chip">Pinterest Shop</span>
         
         <span class="tech-chip">GA4 + Hotjar</span>
       </div>
@@ -428,76 +426,50 @@
   <span class="sec-tag">03 - Scope of Work</span>
   <h2 class="sec-h">What We Deliver.</h2>
   <p class="sec-p">A complete build - discovery through launch. Every deliverable defined up front. No surprises, no scope creep.</p>
-  <div class="scope-grid">
-    <div>
-      <div class="scope-block">
-        <h3><span class="num-dot">1</span>Discovery &amp; Brand Translation</h3>
-        <ul>
-          <li>Brand book audit and design system documentation</li>
-          <li>Competitive landscape and positioning analysis</li>
-          <li>Sitemap and information architecture</li>
-          <li>Customer journey mapping for all 4 audience profiles</li>
-          <li>Wholesale vs. DTC user flow definition</li>
-        </ul>
-      </div>
-      <div class="scope-block" style="margin-top:16px">
-        <h3><span class="num-dot">2</span>UX Design &amp; Wireframes</h3>
-        <ul>
-          <li>Mobile-first wireframes for all page templates</li>
-          <li>Homepage, PLP, PDP, editorial, lookbook, checkout</li>
-          <li>B2B wholesale portal wireframes</li>
-          <li>Interactive prototype for stakeholder review</li>
-          <li>Responsive design across all breakpoints</li>
-        </ul>
-      </div>
-      <div class="scope-block" style="margin-top:16px">
-        <h3><span class="num-dot">3</span>Visual Design &amp; Brand System</h3>
-        <ul>
-          <li>Full visual design aligned to Habitual brand book</li>
-          <li>Typography, color, and spacing system</li>
-          <li>Component library (buttons, cards, nav, filters)</li>
-          <li>Editorial layout templates for seasonal campaigns</li>
-          <li>Photography and video integration guidelines</li>
-        </ul>
-      </div>
+    <div class="scope-grid">
+    <div class="scope-block">
+      <h3><span class="num-dot">1</span>Visual Mockups &amp; Design</h3>
+      <ul>
+        <li>Mobile-first visual mockups for all page templates</li>
+        <li>Homepage, PLP, PDP, editorial, lookbook and checkout</li>
+        <li>Static mockups across all key pages</li>
+        <li>Responsive mockups across desktop and mobile</li>
+        <li>Design handoff documentation for development</li>
+      </ul>
     </div>
-    <div>
-      <div class="scope-block">
-        <h3><span class="num-dot">4</span>Shopify Plus Development</h3>
-        <ul>
-          <li>Custom theme build on Shopify Plus 2.0</li>
-          <li>All page templates: home, collection, product, editorial</li>
-          <li>B2B portal configuration and password protection</li>
-          <li>Metafield structure for editorial content layers</li>
-          <li>Third-party app integrations (email, reviews, loyalty)</li>
-        </ul>
-      </div>
-      <div class="scope-block" style="margin-top:16px">
-        <h3><span class="num-dot">5</span>Personalization &amp; Smart Features</h3>
-        <ul>
-          <li>Denim Fit Concierge - guided size recommendation</li>
-          <li>Style quiz with personalized product recommendations</li>
-          <li>Predictive search and smart filter system</li>
-          <li>Ambassador-linked landing page templates</li>
-          <li>TikTok Shop and Pinterest Shop integration</li>
-        </ul>
-      </div>
-      <div class="scope-block" style="margin-top:16px">
-        <h3><span class="num-dot">6</span>Launch, QA &amp; Handoff</h3>
-        <ul>
-          <li>Cross-browser and device QA testing</li>
-          <li>Performance optimization (Core Web Vitals)</li>
-          <li>SEO technical implementation and metadata</li>
-          <li>Analytics and conversion tracking (GA4, Hotjar)</li>
-          <li>Team training and Shopify admin documentation</li>
-        </ul>
-      </div>
+    <div class="scope-block">
+      <h3><span class="num-dot">2</span>Shopify Plus Development</h3>
+      <ul>
+        <li>Custom theme build on Shopify Plus 2.0</li>
+        <li>All page templates: home, collection, product, editorial</li>
+        <li>Third-party app integrations (email, reviews)</li>
+        <li>Performance optimization and Core Web Vitals</li>
+        <li>SEO technical implementation</li>
+      </ul>
+    </div>
+    <div class="scope-block">
+      <h3><span class="num-dot">3</span>Personalization &amp; Features</h3>
+      <ul>
+        <li>Fit guidance and style quiz</li>
+        <li>Personalized product recommendations</li>
+        <li>Predictive search and smart filters</li>
+        <li>Analytics setup (GA4 + Hotjar)</li>
+        <li>Shopify admin training and documentation</li>
+      </ul>
+    </div>
+    <div class="scope-block">
+      <h3><span class="num-dot">4</span>QA, Launch &amp; Handoff</h3>
+      <ul>
+        <li>Cross-browser and device QA testing</li>
+        <li>Conversion tracking setup</li>
+        <li>Go-live support and monitoring</li>
+        <li>Team training session</li>
+        <li>Post-launch documentation</li>
+      </ul>
     </div>
   </div>
-  <div class="scope-ni">
-    <span class="scope-ni-label">Not Included</span>
-    <p class="scope-ni-text">Product photography and video production &middot; Copywriting and editorial content creation &middot; Ongoing Shopify Plus license (~$2,300/mo) &middot; Third-party app subscription costs &middot; Post-launch retainer (available separately)</p>
   </div>
+  <p class="scope-ni"><span class="scope-ni-label">Not included:</span><span class="scope-ni-text">Product photography and video production &middot; Copywriting and editorial content creation &middot; Ongoing Shopify Plus license (~$2,300/mo) &middot; Third-party app subscription costs &middot; Post-launch retainer (available separately)</span></p>
 </section>
 
 <!- TIMELINE ->
@@ -522,7 +494,7 @@
     <div class="tl-row">
       <div class="tl-d">May 5<br>May 30</div>
       <div class="tl-dot"></div>
-      <div class="tl-c"><h3>Phase 2 - UX Design</h3><p>Mobile-first wireframes for all page templates, wholesale portal UX, interactive prototype for stakeholder review and sign-off.</p></div>
+      <div class="tl-c"><h3>Phase 2 - Visual Mockups</h3><p>Static visual mockups for all key page templates across desktop and mobile, design review and sign-off.</p></div>
     </div>
     <div class="tl-row">
       <div class="tl-d">Jun 2<br>Jun 27</div>
@@ -532,7 +504,7 @@
     <div class="tl-row">
       <div class="tl-d">Jun 30<br>Jul 18</div>
       <div class="tl-dot"></div>
-      <div class="tl-c"><h3>Phase 4 - Development</h3><p>Custom Shopify Plus theme build, all page templates, B2B portal configuration, app integrations, and personalization features.</p></div>
+      <div class="tl-c"><h3>Phase 4 - Development</h3><p>Custom Shopify Plus theme build, all page templates, app integrations, and personalization features.</p></div>
     </div>
     <div class="tl-row">
       <div class="tl-d">Jul 21<br>Aug 1</div>
@@ -563,12 +535,12 @@
       <table>
         <thead><tr><th>Workstream</th><th>What&rsquo;s Included</th><th>Amount</th></tr></thead>
         <tbody>
-          <tr><td>Discovery &amp; Strategy</td><td>Kickoff, brand audit, sitemap, journey mapping, technical architecture</td><td>$5,000</td></tr>
-          <tr><td>UX Design &amp; Wireframes</td><td>All page wireframes, mobile, wholesale portal, interactive prototype</td><td>$10,000</td></tr>
-          <tr><td>Visual Design &amp; Brand System</td><td>Full UI design, component library, editorial templates, asset prep</td><td>$11,000</td></tr>
-          <tr><td>Shopify Plus Development</td><td>Custom theme, all templates, B2B portal, app integrations, backend</td><td>$18,000</td></tr>
-          <tr><td>Personalization &amp; Smart Features</td><td>Fit guidance, style quiz, TikTok/Pinterest Shop, predictive search</td><td>$4,000</td></tr>
-          <tr><td>QA, Launch &amp; Handoff</td><td>Testing, performance, SEO, analytics setup, training, documentation</td><td>$2,000</td></tr>
+          
+          <tr><td>Visual Mockups &amp; Design</td><td>Static mockups for all key pages, mobile and desktop</td><td>$14,000</td></tr>
+          
+          <tr><td>Shopify Plus Development</td><td>Custom theme, all page templates, app integrations, backend configuration</td><td>$24,000</td></tr>
+          <tr><td>Personalization &amp; Smart Features</td><td>Fit guidance, style quiz, predictive search, basic social shop setup</td><td>$8,000</td></tr>
+          <tr><td>QA, Launch &amp; Handoff</td><td>Testing, performance, SEO, analytics setup, training, documentation</td><td>$4,000</td></tr>
           <tr><td colspan="2"><strong>Total (Fixed Fee - Not to Exceed)</strong></td><td><strong>$50,000</strong></td></tr>
         </tbody>
       </table>
@@ -616,7 +588,7 @@
       </div>
       <div class="why-item">
         <div class="why-item-hd"><span class="why-n">4</span><div class="why-item-title">Fixed Fee, Full Scope</div></div>
-        <p class="why-item-body">$50,000, flat. Discovery through launch. No hourly surprises, no scope creep - just delivery on time and on brand.</p>
+        <p class="why-item-body">$50,000, flat. Design, development, and launch. No hourly surprises, no scope creep - just delivery on time and on brand.</p>
       </div>
     </div>
     <div>
